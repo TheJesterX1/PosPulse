@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="database" path="pospulse.db" />
+    <exclude domain="database" path="pospulse.db-shm" />
+    <exclude domain="database" path="pospulse.db-wal" />
+    <exclude domain="cache" path="." />
+</full-backup-content>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Receipt shape -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M30,14 L78,14 L78,82 L67,91 L54,82 L41,91 L30,82 Z"/>
+
+    <!-- White lines on receipt -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M38,32 L70,32"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M38,42 L70,42"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M38,52 L58,52"/>
+
+    <!-- Cyan scan line -->
+    <path android:strokeColor="#22D3EE" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M24,62 L84,62"/>
+    <path android:fillColor="#22D3EE"
+        android:pathData="M24,62m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+    <path android:fillColor="#22D3EE"
+        android:pathData="M84,62m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+
+</vector>
