@@ -32,9 +32,8 @@ jobs:
 
       - name: Build Debug APK
         run: |
-          GRADLEW=$(find . -name "gradlew" -type f | head -1)
-          DIR=$(dirname $GRADLEW)
-          cd $DIR
+          cd PosPulse
+          chmod +x gradlew
           ./gradlew assembleDebug --no-daemon --stacktrace
         env:
           GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3g -Dorg.gradle.daemon=false"
@@ -43,5 +42,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: PosPulse-debug
-          path: "**/app/build/outputs/apk/debug/app-debug.apk"
+          path: "PosPulse/app/build/outputs/apk/debug/app-debug.apk"
           retention-days: 30
